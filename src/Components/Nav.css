@@ -1,0 +1,134 @@
+/* ---------- GENERAL ---------- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-wrapper {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+/* ---------- NAVBAR ---------- */
+.nav-container {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+  justify-content: space-between;
+  z-index: 50;
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: 700;
+  background: #000;
+  color: #fff;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
+.contact-btn {
+  padding: 10px 24px;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+}
+
+/* LEFT AREA */
+.left-side {
+  background: #dcdcdc;
+  padding-left: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hi-text {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.name {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #666;
+  font-weight: 600;
+}
+
+.social-icons {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.icon-box {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+/* RIGHT AREA */
+.right-side {
+  background: #000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-right: 90px;
+}
+
+.hero-img {
+ 
+  height: 100%;
+  width: auto;
+  object-fit: cover;
+
+}
